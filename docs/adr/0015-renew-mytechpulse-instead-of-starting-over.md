@@ -95,6 +95,7 @@ status: proposed
 
 ## 関連リンク
 
+- 判断の Issue: https://github.com/H4aruki/MyTechPulse/issues/331
 - 元の構想: ポートフォリオサイトの「開発の背景」（URL は未記入）
 - 集計した投稿: https://x.com/hana_blob/status/2123397681561383210
 - Go 版への移行: [0001](0001-use-go-modular-monolith.md)、本番の構成: [0003](0003-host-on-cloudflare-pages-and-lightsail.md)
