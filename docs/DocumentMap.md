@@ -23,6 +23,9 @@ docs/
 │   ├── 2026-09-14-go-migration-index.md  … #118〜#129の順序・承認・網羅表
 │   ├── 2026-09-14-issue-*.md             … IssueごとのTDD実装計画
 │   └── 2026-10-09-user-feedback.md       … アンケート機能の実装計画（#84）
+├── product/                              … プロダクトの価値・方向の検討メモ
+│   └── 2026-12-04-product-value-review.md
+│                                           … 価値の見直しの議論のまとめ（壁打ち用）
 ├── adr/                                  … 変更しにくい設計判断と理由
 │   ├── 0001-use-go-modular-monolith.md   … Goモジュラーモノリスの採用
 │   ├── 0002-use-server-side-sessions.md  … サーバー側認証セッションの採用
